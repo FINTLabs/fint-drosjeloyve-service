@@ -47,7 +47,7 @@ dependencyManagement {
         dependency 'org.apache.commons:commons-lang3:3.22.0'
         dependency 'org.apache.logging.log4j:log4j-api:2.26.1'
         dependency 'org.apache.logging.log4j:log4j-to-slf4j:2.26.1'
-        dependency 'org.jetbrains.kotlin:kotlin-stdlib:2.4.21'
+        dependency 'org.jetbrains.kotlin:kotlin-stdlib:2.5.0'
     }
 }
 
@@ -78,7 +78,7 @@ dependencies {
     implementation("org.apache.commons:commons-lang3:3.22.0")
     implementation("com.fasterxml.jackson.core:jackson-core:2.23.0")
 
-    testImplementation 'org.jetbrains.kotlin:kotlin-stdlib:2.4.21'
+    testImplementation 'org.jetbrains.kotlin:kotlin-stdlib:2.5.0'
 
     testImplementation 'com.squareup.okhttp3:mockwebserver:5.5.1'
     testImplementation 'com.squareup.okhttp3:okhttp:5.5.1'
